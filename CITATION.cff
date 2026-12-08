@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this brief, please cite it as below."
+title: "Cultural Continuity, Guardrailed Community AI, and Holographic Mediation: A Scientific Framework for a Local Canadian Pilot"
+type: report
+version: "1.1-draft"
+date-released: "2026-12-08"
+license: CC-BY-4.0
+authors:
+  - family-names: Brisson
+    given-names: Jean-Francois
+    affiliation: "Spark AI NLP / Fredericton Holograms"
+repository-code: "https://github.com/sparkainlp-x/safe-ai-learning-station"
